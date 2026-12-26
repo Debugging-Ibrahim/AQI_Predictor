@@ -1,11 +1,11 @@
 {
   "region": "Faisalabad, Punjab, Pakistan",
-  "last_updated": "2026-12-26T19:54:55.469803+00:00",
+  "last_updated": "2026-12-26T23:21:04.728520+00:00",
   "predictions": {
-    "today": 446.0,
+    "today": 450.0,
     "day1": 220.8,
-    "day2": 324.8,
-    "day3": 233.4
+    "day2": 322.7,
+    "day3": 233.3
   },
   "models_loaded": {
     "day1": "SVR",
@@ -59,23 +59,23 @@
   "pollutants": [
     {
       "pollutant": "PM2.5",
-      "value": 396.7,
+      "value": 382.8,
       "unit": "\u00b5g/m\u00b3",
       "safetyThreshold": 35,
-      "percentageOfLimit": 1133,
+      "percentageOfLimit": 1093,
       "status": "Hazardous (2.6x EPA Limit)"
     },
     {
       "pollutant": "PM10",
-      "value": 409.8,
+      "value": 399.5,
       "unit": "\u00b5g/m\u00b3",
       "safetyThreshold": 150,
-      "percentageOfLimit": 273,
+      "percentageOfLimit": 266,
       "status": "Unhealthy"
     },
     {
       "pollutant": "NO2",
-      "value": 83.0,
+      "value": 82.9,
       "unit": "ppb",
       "safetyThreshold": 53,
       "percentageOfLimit": 156,
