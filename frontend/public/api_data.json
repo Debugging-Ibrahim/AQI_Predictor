@@ -1,11 +1,11 @@
 {
   "region": "Faisalabad, Punjab, Pakistan",
-  "last_updated": "2026-12-29T11:58:33.566260+00:00",
+  "last_updated": "2026-12-29T19:35:48.613118+00:00",
   "predictions": {
     "today": 202.1,
-    "day1": 194.8,
-    "day2": 240.5,
-    "day3": 341.3
+    "day1": 191.2,
+    "day2": 240.8,
+    "day3": 339.6
   },
   "models_loaded": {
     "day1": "SVR",
